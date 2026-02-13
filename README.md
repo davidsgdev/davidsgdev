@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-- 📫 How to reach me: [LinkedIn](www.linkedin.com/in/david-g-82b0a12a)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/david-g-82b0a12a)
 
 <!--
 **davidsgdev/davidsgdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
